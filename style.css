@@ -587,8 +587,8 @@ body[data-theme="ink"] .foot__hello .hl { color: var(--accent); }
 .proj__meta dt { color: var(--muted); }
 .proj__meta dd { margin: 0; font-weight: 600; }
 .notes { display: grid; gap: .75rem; margin-bottom: 2.2rem; }
-.notes li { display: grid; grid-template-columns: 1.6rem 1fr; max-width: 58ch; }
-.notes li::before { content: "→"; font-weight: 700; }
+.notes li { position: relative; padding-left: 1.6rem; max-width: 58ch; }
+.notes li::before { content: "→"; font-weight: 700; position: absolute; left: 0; top: 0; }
 .fig-cap { margin-top: .9rem; display: flex; justify-content: space-between; gap: 1rem; color: var(--muted); }
 .fig-cap b { color: var(--fg); font-weight: 500; }
 
