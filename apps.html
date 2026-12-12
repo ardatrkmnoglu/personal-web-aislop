@@ -59,8 +59,8 @@
           first; the minigames I wrote while learning JavaScript are at the bottom, where they belong.</p>
         <ol class="toc">
           <li><span class="mono">01</span><a href="#lvgl-pfd">lvgl-pfd</a><span class="mono">C</span></li>
-          <li><span class="mono">02</span><a href="#opengl-collab-tests">opengl-collab-tests</a><span class="mono">C</span></li>
-          <li><span class="mono">03</span><a href="#phone-passkeys">phone-passkeys</a><span class="mono">Rust</span></li>
+          <li><span class="mono">02</span><a href="#phone-passkeys">phone-passkeys</a><span class="mono">Rust</span></li>
+          <li><span class="mono">03</span><a href="#opengl-collab-tests">opengl-collab-tests</a><span class="mono">C</span></li>
           <li><span class="mono">04</span><a href="#ardonium-os">ardonium/OS</a><span class="mono">ASM</span></li>
           <li><span class="mono">05</span><a href="#bench">On the bench</a><span class="mono">7 more</span></li>
           <li><span class="mono">06</span><a href="#early">Early days</a><span class="mono">8 minigames</span></li>
@@ -170,58 +170,10 @@
       </div>
     </section>
 
-    <!-- 02 · opengl-collab-tests --------------------------------------- -->
-    <section class="scene proj wrap" id="opengl-collab-tests" data-theme="pink" data-label="02 — opengl-collab-tests">
+    <!-- 02 · phone-passkeys --------------------------------------------- -->
+    <section class="scene proj wrap" id="phone-passkeys" data-theme="lime" data-label="02 — phone-passkeys">
       <header class="shead rv">
         <span class="mono">02</span>
-        <h2>Safety-critical graphics</h2>
-        <span class="mono">2026 · team of four</span>
-      </header>
-      <div class="proj__grid">
-        <div class="proj__body">
-          <h3 class="proj__name split">opengl-collab-tests</h3>
-          <p class="proj__one rv">A robustness test suite for OpenGL SC 2.0, the safety-critical profile.</p>
-          <div class="rv">
-            <p>Four contributors, one shared harness, a directory each. The suite feeds drivers the inputs nobody is
-              supposed to send — invalid enums, exhausted memory, sentinel values — and checks that the error
-              they return is exactly the one the specification promises.</p>
-            <p>The trick is containment. Every test runs in its own <code>fork()</code>ed child and the parent
-              collects it with <code>waitpid()</code>, so a driver that segfaults or aborts costs one test case,
-              not the whole run. A crash becomes a result you can read.</p>
-          </div>
-          <ul class="notes rv">
-            <li>My share: whole-framebuffer operations, shaders &amp; programs, and vertices.</li>
-            <li>Every case follows one naming scheme, <code>GS_GL20SC_&lt;CATEGORY&gt;_&lt;FUNCTION&gt;_ROBUSTNESS_TP_&lt;NNN&gt;</code>, so a failure points straight at its spec section.</li>
-          </ul>
-          <dl class="proj__meta mono rv">
-            <div><dt>Stack</dt><dd>C · OpenGL SC 2.0 · POSIX</dd></div>
-            <div><dt>Team</dt><dd>4 contributors</dd></div>
-            <div><dt>Status</dt><dd>Stable</dd></div>
-          </dl>
-          <a class="link-big rv" href="https://github.com/ardatrkmnoglu/opengl-collab-tests">Source on GitHub ↗</a>
-        </div>
-
-        <figure class="proj__fig rv">
-<pre class="term" aria-label="Illustration of a test run in which one crashing test is contained"><span style="--n:0" class="dim">$ ./rtests</span>
-<span style="--n:1">fork → 41207  glClear              TP_001  <i class="ok">PASS</i></span>
-<span style="--n:2">fork → 41208  glColorMask          TP_002  <i class="ok">PASS</i></span>
-<span style="--n:3">fork → 41209  glClearStencil       TP_001  <i class="ok">PASS</i></span>
-<span style="--n:4">fork → 41210  glProgramBinary      TP_003  <i class="bad">SIGSEGV</i></span>
-<span style="--n:5" class="dim">      └ child died, parent fine — logged, moving on</span>
-<span style="--n:6">fork → 41211  glUseProgram         TP_002  <i class="ok">PASS</i></span>
-<span style="--n:7">fork → 41212  glVertexAttribPointer TP_004 <i class="ok">PASS</i></span>
-<span style="--n:8">fork → 41213  glDrawRangeElements  TP_001  <i class="ok">PASS</i></span>
-<span style="--n:9" class="dim">—</span>
-<span style="--n:10">6 passed · <i class="bad">1 crashed (contained)</i> · suite finished</span></pre>
-          <figcaption class="fig-cap mono"><b>Fig. 2 — A crash is a result, not an outage</b><span>Illustrative run</span></figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- 03 · phone-passkeys --------------------------------------------- -->
-    <section class="scene proj wrap" id="phone-passkeys" data-theme="lime" data-label="03 — phone-passkeys">
-      <header class="shead rv">
-        <span class="mono">03</span>
         <h2>Browser security</h2>
         <span class="mono">Active · Dec 2026</span>
       </header>
@@ -264,7 +216,55 @@
             </ol>
             <svg id="qr" class="qr" viewBox="-2 -2 29 29" shape-rendering="crispEdges" aria-hidden="true"></svg>
           </div>
-          <figcaption class="fig-cap mono"><b>Fig. 3 — One sign-in, end to end</b><span>QR is decorative</span></figcaption>
+          <figcaption class="fig-cap mono"><b>Fig. 2 — One sign-in, end to end</b><span>QR is decorative</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 03 · opengl-collab-tests --------------------------------------- -->
+    <section class="scene proj wrap" id="opengl-collab-tests" data-theme="pink" data-label="03 — opengl-collab-tests">
+      <header class="shead rv">
+        <span class="mono">03</span>
+        <h2>Safety-critical graphics</h2>
+        <span class="mono">2026 · team of four</span>
+      </header>
+      <div class="proj__grid">
+        <div class="proj__body">
+          <h3 class="proj__name split">opengl-collab-tests</h3>
+          <p class="proj__one rv">A robustness test suite for OpenGL SC 2.0, the safety-critical profile.</p>
+          <div class="rv">
+            <p>Four contributors, one shared harness, a directory each. The suite feeds drivers the inputs nobody is
+              supposed to send — invalid enums, exhausted memory, sentinel values — and checks that the error
+              they return is exactly the one the specification promises.</p>
+            <p>The trick is containment. Every test runs in its own <code>fork()</code>ed child and the parent
+              collects it with <code>waitpid()</code>, so a driver that segfaults or aborts costs one test case,
+              not the whole run. A crash becomes a result you can read.</p>
+          </div>
+          <ul class="notes rv">
+            <li>My share: whole-framebuffer operations, shaders &amp; programs, and vertices.</li>
+            <li>Every case follows one naming scheme, <code>GS_GL20SC_&lt;CATEGORY&gt;_&lt;FUNCTION&gt;_ROBUSTNESS_TP_&lt;NNN&gt;</code>, so a failure points straight at its spec section.</li>
+          </ul>
+          <dl class="proj__meta mono rv">
+            <div><dt>Stack</dt><dd>C · OpenGL SC 2.0 · POSIX</dd></div>
+            <div><dt>Team</dt><dd>4 contributors</dd></div>
+            <div><dt>Status</dt><dd>Stable</dd></div>
+          </dl>
+          <a class="link-big rv" href="https://github.com/ardatrkmnoglu/opengl-collab-tests">Source on GitHub ↗</a>
+        </div>
+
+        <figure class="proj__fig rv">
+<pre class="term" aria-label="Illustration of a test run in which one crashing test is contained"><span style="--n:0" class="dim">$ ./rtests</span>
+<span style="--n:1">fork → 41207  glClear              TP_001  <i class="ok">PASS</i></span>
+<span style="--n:2">fork → 41208  glColorMask          TP_002  <i class="ok">PASS</i></span>
+<span style="--n:3">fork → 41209  glClearStencil       TP_001  <i class="ok">PASS</i></span>
+<span style="--n:4">fork → 41210  glProgramBinary      TP_003  <i class="bad">SIGSEGV</i></span>
+<span style="--n:5" class="dim">      └ child died, parent fine — logged, moving on</span>
+<span style="--n:6">fork → 41211  glUseProgram         TP_002  <i class="ok">PASS</i></span>
+<span style="--n:7">fork → 41212  glVertexAttribPointer TP_004 <i class="ok">PASS</i></span>
+<span style="--n:8">fork → 41213  glDrawRangeElements  TP_001  <i class="ok">PASS</i></span>
+<span style="--n:9" class="dim">—</span>
+<span style="--n:10">6 passed · <i class="bad">1 crashed (contained)</i> · suite finished</span></pre>
+          <figcaption class="fig-cap mono"><b>Fig. 3 — A crash is a result, not an outage</b><span>Illustrative run</span></figcaption>
         </figure>
       </div>
     </section>
@@ -316,10 +316,26 @@
       </header>
       <ol class="index">
         <li class="rv">
-          <a class="row" href="https://github.com/ardatrkmnoglu/acme-digisim-gui">
-            <span class="row__name">acme-digisim-gui</span>
-            <span class="row__what">A graphical front-end for <i>metwse/acme</i>, a digital-circuit simulator, written straight against Xlib.</span>
-            <span class="row__tag mono">C · X11</span>
+          <a class="row" href="https://github.com/ardatrkmnoglu/video-archiver">
+            <span class="row__name">video-archiver</span>
+            <span class="row__what">Share a video link from my phone; it lands in Photos, via SSH, yt-dlp, ffmpeg and AppleScript.</span>
+            <span class="row__tag mono">Shell</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://ardatrkmnoglu.github.io/lawyer-finder/">
+            <span class="row__name">lawyer-finder</span>
+            <span class="row__what">A directory of law firms and independent lawyers, searchable by name, city or practice area.</span>
+            <span class="row__tag mono">Web · live</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/scan-unprinted-docs">
+            <span class="row__name">scan-unprinted-docs</span>
+            <span class="row__what">Makes a PDF you filled in on an iPad look printed, hand-filled and scanned — for offices that still insist on paper.</span>
+            <span class="row__tag mono">Python</span>
             <span class="row__go" aria-hidden="true">↗</span>
           </a>
         </li>
@@ -332,10 +348,10 @@
           </a>
         </li>
         <li class="rv">
-          <a class="row" href="https://github.com/ardatrkmnoglu/scan-unprinted-docs">
-            <span class="row__name">scan-unprinted-docs</span>
-            <span class="row__what">Makes a PDF you filled in on an iPad look printed, hand-filled and scanned — for offices that still insist on paper.</span>
-            <span class="row__tag mono">Python</span>
+          <a class="row" href="https://github.com/ardatrkmnoglu/acme-digisim-gui">
+            <span class="row__name">acme-digisim-gui</span>
+            <span class="row__what">A graphical front-end for <i>metwse/acme</i>, a digital-circuit simulator, written straight against Xlib.</span>
+            <span class="row__tag mono">C · X11</span>
             <span class="row__go" aria-hidden="true">↗</span>
           </a>
         </li>
@@ -355,22 +371,6 @@
             <span class="row__go" aria-hidden="true">↗</span>
           </a>
         </li>
-        <li class="rv">
-          <a class="row" href="https://github.com/ardatrkmnoglu/video-archiver">
-            <span class="row__name">video-archiver</span>
-            <span class="row__what">Share a video link from my phone; it lands in Photos, via SSH, yt-dlp, ffmpeg and AppleScript.</span>
-            <span class="row__tag mono">Shell</span>
-            <span class="row__go" aria-hidden="true">↗</span>
-          </a>
-        </li>
-        <li class="rv">
-          <a class="row" href="https://ardatrkmnoglu.github.io/lawyer-finder/">
-            <span class="row__name">lawyer-finder</span>
-            <span class="row__what">A directory of law firms and independent lawyers, searchable by name, city or practice area.</span>
-            <span class="row__tag mono">Web · live</span>
-            <span class="row__go" aria-hidden="true">↗</span>
-          </a>
-        </li>
       </ol>
       <div class="after rv">
         <a class="link-big" href="https://github.com/ardatrkmnoglu?tab=repositories">All repositories on GitHub ↗</a>
@@ -382,7 +382,7 @@
       <header class="shead rv">
         <span class="mono">06</span>
         <h2>Early days</h2>
-        <span class="mono">2024 – 2025 · JavaScript</span>
+        <span class="mono">2023 – 2024 · JavaScript</span>
       </header>
       <div class="early__intro rv">
         <h2>Before any of the above.</h2>
