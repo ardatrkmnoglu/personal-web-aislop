@@ -4,109 +4,430 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mini-applications and games built by Arda Türkmenoğlu.">
-  <title>Applications — Arda Türkmenoğlu</title>
+  <meta name="description"
+    content="Projects by Arda Türkmenoğlu: a primary flight display in LVGL, OpenGL SC 2.0 robustness tests, phone passkeys for Firefox on Linux, an x86 operating system, and early minigames.">
+  <meta name="theme-color" content="#c9b8ff">
+  <title>Work — Arda Türkmenoğlu</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function (d) {
+      d.classList.add("js");
+      var m = null;
+      try { m = localStorage.getItem("mode"); } catch (e) {}
+      d.dataset.mode = m || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    })(document.documentElement);
+  </script>
 </head>
 
-<body>
-  <nav class="navbar">
-    <ul>
-      <li>
-        <p><img class="logo" src="images/logo2tr.png" alt="Logo"></p>
-      </li>
-      <li><a href="index.html">Homepage</a></li>
-      <li><a href="funfacts.html">About</a></li>
-      <li><a href="https://ardatrkmnoglu.com/cv/resume.html">Resume</a></li>
-      <li><a href="apps.html" class="active">Applications</a></li>
-    </ul>
-  </nav>
+<body data-theme="lilac">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <div class="main-container">
-    <div class="page-header fade-in">
-      <h1>Apps & Minigames</h1>
-    </div>
+  <header class="bar">
+    <a class="mark" href="index.html" aria-label="Arda Türkmenoğlu, home">
+      <svg viewBox="0 0 160 440" aria-hidden="true">
+        <line x1="62" y1="22" x2="140" y2="108" />
+        <line x1="18" y1="220" x2="140" y2="220" />
+        <line x1="62" y1="418" x2="140" y2="332" />
+      </svg>
+      <span>Arda Türkmenoğlu</span>
+    </a>
+    <p class="where mono" aria-hidden="true"><span>Work</span></p>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Index</a>
+      <a href="apps.html" aria-current="page">Work</a>
+      <a href="funfacts.html">About</a>
+      <a href="index.html#resume">Résumé</a>
+    </nav>
+    <button class="mode" type="button" aria-pressed="false" aria-label="Dark mode">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" /><path d="M10 2a8 8 0 0 1 0 16z" /></svg>
+      <span class="mono">Dark</span>
+    </button>
+  </header>
 
-    <section class="fade-in">
-      <div class="apps-grid">
-        <div class="glass-card app-card" id="button1">
-          <span class="app-icon">🧮</span>
-          <span class="app-name">Calculator</span>
-        </div>
-        <div class="glass-card app-card" id="button2">
-          <span class="app-icon">🕐</span>
-          <span class="app-name">Digital Clock</span>
-        </div>
-        <div class="glass-card app-card" id="button3">
-          <span class="app-icon">⏱️</span>
-          <span class="app-name">Stopwatch</span>
-        </div>
-        <div class="glass-card app-card" id="button4">
-          <span class="app-icon">🔢</span>
-          <span class="app-name">Counter</span>
-        </div>
-        <div class="glass-card app-card" id="button5">
-          <span class="app-icon">🎯</span>
-          <span class="app-name">Number Guessing Game</span>
-        </div>
-        <div class="glass-card app-card" id="button6">
-          <span class="app-icon">✊</span>
-          <span class="app-name">Rock-Paper-Scissors</span>
-        </div>
-        <div class="glass-card app-card" id="button7">
-          <span class="app-icon">📝</span>
-          <span class="app-name">Word Prediction Game</span>
-        </div>
-        <div class="glass-card app-card" id="button8">
-          <span class="app-icon">⛅</span>
-          <span class="app-name">Weather App</span>
-        </div>
+  <main id="main">
+
+    <!-- Hero ------------------------------------------------------------ -->
+    <section class="scene work-hero wrap" data-theme="lilac" data-label="Work">
+      <h1 class="split">Work</h1>
+      <div class="work-hero__sub rv">
+        <p>Mostly C, some Rust, and one operating system that doesn't do anything yet. The serious work comes
+          first; the minigames I wrote while learning JavaScript are at the bottom, where they belong.</p>
+        <ol class="toc">
+          <li><span class="mono">01</span><a href="#lvgl-pfd">lvgl-pfd</a><span class="mono">C</span></li>
+          <li><span class="mono">02</span><a href="#opengl-collab-tests">opengl-collab-tests</a><span class="mono">C</span></li>
+          <li><span class="mono">03</span><a href="#phone-passkeys">phone-passkeys</a><span class="mono">Rust</span></li>
+          <li><span class="mono">04</span><a href="#ardonium-os">ardonium/OS</a><span class="mono">ASM</span></li>
+          <li><span class="mono">05</span><a href="#bench">On the bench</a><span class="mono">7 more</span></li>
+          <li><span class="mono">06</span><a href="#early">Early days</a><span class="mono">8 minigames</span></li>
+        </ol>
       </div>
     </section>
-  </div>
 
-  <footer>
-    <img src="images/logotrn2.png" alt="Team Sunlight Logo">
-    <p>© 2026 Arda Türkmenoğlu</p>
-    <p class="footer-links">
-      <a href="https://github.com/ardatrkmnoglu">GitHub</a>
-      <a href="https://x.com/ArdaTrkmnoglu">Twitter</a>
-      <a href="https://instagram.com/ardatrkmnoglu">Instagram</a>
-      <a href="https://linkedin.com/in/ardatrkmnoglu">LinkedIn</a>
-    </p>
+    <!-- 01 · lvgl-pfd --------------------------------------------------- -->
+    <section class="scene proj wrap" id="lvgl-pfd" data-theme="sky" data-label="01 — lvgl-pfd">
+      <header class="shead rv">
+        <span class="mono">01</span>
+        <h2>Avionics display</h2>
+        <span class="mono">2026 · HAVELSAN internship</span>
+      </header>
+      <div class="proj__grid">
+        <div class="proj__body">
+          <h3 class="proj__name split">lvgl-pfd</h3>
+          <p class="proj__one rv">A Boeing-style primary flight display, written in C on LVGL.</p>
+          <div class="rv">
+            <p>The instruments a pilot looks at most: artificial horizon, pitch ladder, roll arc, speed and
+              altitude tapes, heading tape and the flight-mode annunciators along the top. Rendered through an
+              SDL2 window on the desktop, and sized for the 480 × 272 screen of an STM32H745I Discovery
+              board.</p>
+            <p>None of it uses LVGL's stock widgets. Everything is drawn with low-level calls, triangle primitives,
+              custom 2D rotation and clipping masks, so the rendering pipeline stays small enough for real
+              embedded avionics hardware.</p>
+          </div>
+          <dl class="proj__meta mono rv">
+            <div><dt>Stack</dt><dd>C · LVGL · SDL2</dd></div>
+            <div><dt>Target</dt><dd>STM32H745I Discovery, 480 × 272</dd></div>
+            <div><dt>Extras</dt><dd>Day / night palettes, responsive scaling</dd></div>
+            <div><dt>Status</dt><dd>Stable</dd></div>
+          </dl>
+          <a class="link-big rv" href="https://github.com/ardatrkmnoglu/lvgl-pfd">Source on GitHub ↗</a>
+        </div>
+
+        <figure class="proj__fig rv">
+          <svg id="pfd" class="pfd" viewBox="0 0 480 272" role="img"
+            aria-label="Animated primary flight display. It banks and climbs as you scroll the page.">
+            <defs>
+              <clipPath id="adi-clip"><rect x="150" y="46" width="180" height="180" rx="18" /></clipPath>
+              <clipPath id="spd-clip"><rect x="62" y="46" width="60" height="180" /></clipPath>
+              <clipPath id="alt-clip"><rect x="356" y="46" width="66" height="180" /></clipPath>
+              <clipPath id="hdg-clip"><rect x="150" y="240" width="180" height="30" /></clipPath>
+            </defs>
+
+            <!-- attitude -->
+            <g clip-path="url(#adi-clip)">
+              <g id="horizon" transform="translate(240 136)">
+                <rect x="-400" y="-600" width="800" height="600" fill="#1f86e0" />
+                <rect x="-400" y="0" width="800" height="600" fill="#8f5326" />
+                <line x1="-400" x2="400" y1="0" y2="0" stroke="#fff" stroke-width="2" />
+                <g id="ladder"></g>
+              </g>
+            </g>
+
+            <!-- roll scale -->
+            <g fill="none" stroke="#fff" stroke-width="1.5">
+              <path d="M 194.5 57.2 A 91 91 0 0 1 285.5 57.2" />
+              <line x1="240" y1="45" x2="240" y2="36" transform="rotate(-10 240 136)" />
+              <line x1="240" y1="45" x2="240" y2="36" transform="rotate(10 240 136)" />
+              <line x1="240" y1="45" x2="240" y2="34" transform="rotate(-20 240 136)" />
+              <line x1="240" y1="45" x2="240" y2="34" transform="rotate(20 240 136)" />
+              <line x1="240" y1="45" x2="240" y2="30" transform="rotate(-30 240 136)" />
+              <line x1="240" y1="45" x2="240" y2="30" transform="rotate(30 240 136)" />
+            </g>
+            <path d="M240 45 l-6 -9 h12 z" fill="#fff" />
+            <g id="roll-ptr"><path d="M240 47 l-6 9 h12 z" fill="#fff" /></g>
+
+            <!-- aircraft symbol -->
+            <g fill="#111" stroke="#fff" stroke-width="1.6">
+              <path d="M186 133 h34 v12 h-6 v-6 h-28 z" />
+              <path d="M294 133 h-34 v12 h6 v-6 h28 z" />
+              <rect x="235" y="131" width="10" height="10" />
+            </g>
+
+            <!-- speed tape -->
+            <rect x="62" y="46" width="60" height="180" fill="#3c3f44" opacity=".85" />
+            <g clip-path="url(#spd-clip)"><g id="spd-tape"></g></g>
+            <rect x="60" y="124" width="48" height="24" fill="#000" stroke="#fff" stroke-width="1.5" />
+            <text id="spd-val" class="wt" x="102" y="141" font-size="15" text-anchor="end">250</text>
+
+            <!-- altitude tape -->
+            <rect x="356" y="46" width="66" height="180" fill="#3c3f44" opacity=".85" />
+            <g clip-path="url(#alt-clip)"><g id="alt-tape"></g></g>
+            <rect x="370" y="124" width="62" height="24" fill="#000" stroke="#fff" stroke-width="1.5" />
+            <text id="alt-val" class="wt" x="376" y="141" font-size="15">10000</text>
+
+            <!-- heading tape -->
+            <rect x="150" y="240" width="180" height="30" fill="#3c3f44" opacity=".85" />
+            <g clip-path="url(#hdg-clip)"><g id="hdg-tape"></g></g>
+            <rect x="222" y="226" width="36" height="16" fill="#000" stroke="#fff" stroke-width="1.2" />
+            <text id="hdg-val" class="wt" x="240" y="238" font-size="11" text-anchor="middle">095</text>
+
+            <!-- flight mode annunciators -->
+            <g stroke="#6a6e75" stroke-width="1" fill="none">
+              <rect x="150" y="8" width="60" height="22" />
+              <rect x="210" y="8" width="60" height="22" />
+              <rect x="270" y="8" width="60" height="22" />
+            </g>
+            <text class="g" x="180" y="23" font-size="10" text-anchor="middle">FMC SPD</text>
+            <text class="g" x="240" y="23" font-size="10" text-anchor="middle">LNAV</text>
+            <text class="g" x="300" y="23" font-size="10" text-anchor="middle">VNAV PTH</text>
+          </svg>
+          <figcaption class="fig-cap mono"><b>Fig. 1 — Scroll to fly</b><span>Point at it to bank</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 02 · opengl-collab-tests --------------------------------------- -->
+    <section class="scene proj wrap" id="opengl-collab-tests" data-theme="pink" data-label="02 — opengl-collab-tests">
+      <header class="shead rv">
+        <span class="mono">02</span>
+        <h2>Safety-critical graphics</h2>
+        <span class="mono">2026 · team of four</span>
+      </header>
+      <div class="proj__grid">
+        <div class="proj__body">
+          <h3 class="proj__name split">opengl-collab-tests</h3>
+          <p class="proj__one rv">A robustness test suite for OpenGL SC 2.0, the safety-critical profile.</p>
+          <div class="rv">
+            <p>Four contributors, one shared harness, a directory each. The suite feeds drivers the inputs nobody is
+              supposed to send — invalid enums, exhausted memory, sentinel values — and checks that the error
+              they return is exactly the one the specification promises.</p>
+            <p>The trick is containment. Every test runs in its own <code>fork()</code>ed child and the parent
+              collects it with <code>waitpid()</code>, so a driver that segfaults or aborts costs one test case,
+              not the whole run. A crash becomes a result you can read.</p>
+          </div>
+          <ul class="notes rv">
+            <li>My share: whole-framebuffer operations, shaders &amp; programs, and vertices.</li>
+            <li>Every case follows one naming scheme, <code>GS_GL20SC_&lt;CATEGORY&gt;_&lt;FUNCTION&gt;_ROBUSTNESS_TP_&lt;NNN&gt;</code>, so a failure points straight at its spec section.</li>
+          </ul>
+          <dl class="proj__meta mono rv">
+            <div><dt>Stack</dt><dd>C · OpenGL SC 2.0 · POSIX</dd></div>
+            <div><dt>Team</dt><dd>4 contributors</dd></div>
+            <div><dt>Status</dt><dd>Stable</dd></div>
+          </dl>
+          <a class="link-big rv" href="https://github.com/ardatrkmnoglu/opengl-collab-tests">Source on GitHub ↗</a>
+        </div>
+
+        <figure class="proj__fig rv">
+<pre class="term" aria-label="Illustration of a test run in which one crashing test is contained"><span style="--n:0" class="dim">$ ./rtests</span>
+<span style="--n:1">fork → 41207  glClear              TP_001  <i class="ok">PASS</i></span>
+<span style="--n:2">fork → 41208  glColorMask          TP_002  <i class="ok">PASS</i></span>
+<span style="--n:3">fork → 41209  glClearStencil       TP_001  <i class="ok">PASS</i></span>
+<span style="--n:4">fork → 41210  glProgramBinary      TP_003  <i class="bad">SIGSEGV</i></span>
+<span style="--n:5" class="dim">      └ child died, parent fine — logged, moving on</span>
+<span style="--n:6">fork → 41211  glUseProgram         TP_002  <i class="ok">PASS</i></span>
+<span style="--n:7">fork → 41212  glVertexAttribPointer TP_004 <i class="ok">PASS</i></span>
+<span style="--n:8">fork → 41213  glDrawRangeElements  TP_001  <i class="ok">PASS</i></span>
+<span style="--n:9" class="dim">—</span>
+<span style="--n:10">6 passed · <i class="bad">1 crashed (contained)</i> · suite finished</span></pre>
+          <figcaption class="fig-cap mono"><b>Fig. 2 — A crash is a result, not an outage</b><span>Illustrative run</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 03 · phone-passkeys --------------------------------------------- -->
+    <section class="scene proj wrap" id="phone-passkeys" data-theme="lime" data-label="03 — phone-passkeys">
+      <header class="shead rv">
+        <span class="mono">03</span>
+        <h2>Browser security</h2>
+        <span class="mono">Active · Dec 2026</span>
+      </header>
+      <div class="proj__grid">
+        <div class="proj__body">
+          <h3 class="proj__name split">phone-passkeys</h3>
+          <p class="proj__one rv">Sign in to sites with the passkey on your phone — from Firefox, on Linux.</p>
+          <div class="rv">
+            <p>Chrome shows a QR code, you scan it with your phone, you're in. Firefox on Linux can't: it doesn't
+              implement WebAuthn's <i>hybrid</i> transport, so sites that only offer phone passkeys are a dead end.
+              This fills the gap with a browser extension and a small native helper written in Rust on
+              libwebauthn.</p>
+            <p>It's a hardened fork of <a href="https://github.com/Victorohrn/phone-passkeys">Victorohrn/phone-passkeys</a>.
+              Same protocol core; less exposed to web pages; and the native helper is confined by three
+              independent sandbox layers.</p>
+          </div>
+          <dl class="proj__meta mono rv">
+            <div><dt>Stack</dt><dd>Rust · libwebauthn · WebExtensions</dd></div>
+            <div><dt>Protocol</dt><dd>CTAP2 over caBLE (hybrid)</dd></div>
+            <div><dt>Status</dt><dd>In active development</dd></div>
+          </dl>
+          <a class="link-big rv" href="https://github.com/ardatrkmnoglu/phone-passkeys">Source on GitHub ↗</a>
+        </div>
+
+        <figure class="proj__fig rv">
+          <div class="pass">
+            <ol class="pipe">
+              <li><b>The page</b><small>calls navigator.credentials.get()</small></li>
+              <li><b>page.js → bridge.js</b><small>WebAuthn entry points swapped in the page world</small></li>
+              <li><b>background.js</b><small>opens the QR dialog · native messaging, stdio JSON</small></li>
+              <li><b>phone-passkeys-host</b><small>Rust · libwebauthn · sandboxed</small>
+                <ol>
+                  <li>Draws the FIDO:/ QR code</li>
+                  <li>Checks the phone is nearby over BLE</li>
+                  <li>Opens a WebSocket tunnel via the relay</li>
+                  <li>Noise handshake, then CTAP2</li>
+                </ol>
+              </li>
+              <li><b>Back to the page</b><small>a standard WebAuthn credential</small></li>
+            </ol>
+            <svg id="qr" class="qr" viewBox="-2 -2 29 29" shape-rendering="crispEdges" aria-hidden="true"></svg>
+          </div>
+          <figcaption class="fig-cap mono"><b>Fig. 3 — One sign-in, end to end</b><span>QR is decorative</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 04 · ardonium/OS ------------------------------------------------ -->
+    <section class="scene proj wrap" id="ardonium-os" data-theme="amber" data-label="04 — ardonium/OS">
+      <header class="shead rv">
+        <span class="mono">04</span>
+        <h2>Operating system</h2>
+        <span class="mono">Work in progress</span>
+      </header>
+      <div class="proj__grid">
+        <div class="proj__body">
+          <h3 class="proj__name split">ardonium/OS</h3>
+          <p class="proj__one rv">A bootloader and kernel in x86 assembly, from an empty file.</p>
+          <div class="rv">
+            <p>No C runtime, no borrowed bootloader. The point is to understand every instruction between the
+              firmware handing over control and the machine doing something useful — and to build the rest of an
+              operating system on top of that foundation.</p>
+            <p>It's early. The README is honest about it, and so is the screen on the right.</p>
+          </div>
+          <dl class="proj__meta mono rv">
+            <div><dt>Stack</dt><dd>x86 Assembly</dd></div>
+            <div><dt>Status</dt><dd>Work in progress</dd></div>
+          </dl>
+          <a class="link-big rv" href="https://github.com/ardatrkmnoglu/ardonium-os">Source on GitHub ↗</a>
+        </div>
+
+        <figure class="proj__fig rv">
+          <div class="crt" role="img" aria-label="Text screen reading: ardonium/OS. No features (for now). No claims. Just a simple OS.">
+            <p>ardonium/OS</p>
+            <p> </p>
+            <p>No features (for now).</p>
+            <p>No claims.</p>
+            <p>Just a simple OS.</p>
+            <p>&gt; </p>
+          </div>
+          <figcaption class="fig-cap mono"><b>Fig. 4 — Quoted from its README</b><span>Not a screenshot</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 05 · Bench ------------------------------------------------------ -->
+    <section class="scene block wrap bench" id="bench" data-theme="mint" data-label="05 — On the bench">
+      <header class="shead rv">
+        <span class="mono">05</span>
+        <h2>On the bench</h2>
+        <span class="mono">Smaller things, coursework, tools</span>
+      </header>
+      <ol class="index">
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/acme-digisim-gui">
+            <span class="row__name">acme-digisim-gui</span>
+            <span class="row__what">A graphical front-end for <i>metwse/acme</i>, a digital-circuit simulator, written straight against Xlib.</span>
+            <span class="row__tag mono">C · X11</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/itu-bbf202e-term-project">
+            <span class="row__name">Point clouds, by hand</span>
+            <span class="row__what">My own truncated SVD, then PCA for oriented bounding boxes and surface normals. An ITU term project.</span>
+            <span class="row__tag mono">Python</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/scan-unprinted-docs">
+            <span class="row__name">scan-unprinted-docs</span>
+            <span class="row__what">Makes a PDF you filled in on an iPad look printed, hand-filled and scanned — for offices that still insist on paper.</span>
+            <span class="row__tag mono">Python</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/pthread-posix-playground">
+            <span class="row__name">pthread-posix-playground</span>
+            <span class="row__what">Multithreading, syscalls, POSIX and a little networking: OS concepts, poked at until they made sense.</span>
+            <span class="row__tag mono">C</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/opengl-playground">
+            <span class="row__name">opengl-playground</span>
+            <span class="row__what">First steps in OpenGL, plus the robustness and performance probes that led to the SC 2.0 work.</span>
+            <span class="row__tag mono">C · OpenGL</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://github.com/ardatrkmnoglu/video-archiver">
+            <span class="row__name">video-archiver</span>
+            <span class="row__what">Share a video link from my phone; it lands in Photos, via SSH, yt-dlp, ffmpeg and AppleScript.</span>
+            <span class="row__tag mono">Shell</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="https://ardatrkmnoglu.github.io/lawyer-finder/">
+            <span class="row__name">lawyer-finder</span>
+            <span class="row__what">A directory of law firms and independent lawyers, searchable by name, city or practice area.</span>
+            <span class="row__tag mono">Web · live</span>
+            <span class="row__go" aria-hidden="true">↗</span>
+          </a>
+        </li>
+      </ol>
+      <div class="after rv">
+        <a class="link-big" href="https://github.com/ardatrkmnoglu?tab=repositories">All repositories on GitHub ↗</a>
+      </div>
+    </section>
+
+    <!-- 06 · Early days (kept quiet on purpose) ------------------------- -->
+    <section class="scene early wrap" id="early" data-theme="kraft" data-label="06 — Early days">
+      <header class="shead rv">
+        <span class="mono">06</span>
+        <h2>Early days</h2>
+        <span class="mono">2024 – 2025 · JavaScript</span>
+      </header>
+      <div class="early__intro rv">
+        <h2>Before any of the above.</h2>
+        <p>Eight small browser apps from when I was first learning JavaScript. They're clumsy in places, and I'm
+          keeping them anyway — everyone's first calculator deserves a home.</p>
+      </div>
+      <ol class="rv">
+        <li><a href="https://ardatrkmnoglu.com/apps/calc.html"><span class="mono">01</span>Calculator</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/clock.html"><span class="mono">02</span>Digital clock</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/stopwatch.html"><span class="mono">03</span>Stopwatch</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/count.html"><span class="mono">04</span>Counter</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/guess.html"><span class="mono">05</span>Number guessing</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/rcsgame.html"><span class="mono">06</span>Rock, paper, scissors</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/wordgame.html"><span class="mono">07</span>Word prediction</a></li>
+        <li><a href="https://ardatrkmnoglu.com/apps/weather.html"><span class="mono">08</span>Weather</a></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="scene foot wrap" data-theme="ink" data-label="Say hello">
+    <p class="foot__hello split">Say <span class="hl">merhaba.</span></p>
+    <div class="foot__grid">
+      <nav class="foot__links" aria-label="Elsewhere">
+        <a href="https://github.com/ardatrkmnoglu">GitHub</a>
+        <a href="https://linkedin.com/in/ardatrkmnoglu">LinkedIn</a>
+        <a href="https://x.com/ArdaTrkmnoglu">X / Twitter</a>
+        <a href="https://instagram.com/ardatrkmnoglu">Instagram</a>
+      </nav>
+      <div>
+        <p class="mono" style="opacity:.6">Email</p>
+        <button class="mail" type="button">Show address</button>
+        <p class="foot__note" style="margin-top:1.5rem">ITU Ayazağa Campus, Maslak, Istanbul.</p>
+      </div>
+      <p class="foot__note">This is an alternate edition of my site. The original, hand-written one is still up
+        at <a href="https://ardatrkmnoglu.com">ardatrkmnoglu.com</a>.</p>
+    </div>
+    <div class="foot__base mono">
+      <img src="images/logotrn2.png" alt="Team Sunlight" width="795" height="596" loading="lazy">
+      <span>© 2026 Arda Türkmenoğlu</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
 
-  <script>
-    const buttons = {
-      button1: "https://ardatrkmnoglu.com/apps/calc.html",
-      button2: "https://ardatrkmnoglu.com/apps/clock.html",
-      button3: "https://ardatrkmnoglu.com/apps/stopwatch.html",
-      button4: "https://ardatrkmnoglu.com/apps/count.html",
-      button5: "https://ardatrkmnoglu.com/apps/guess.html",
-      button6: "https://ardatrkmnoglu.com/apps/rcsgame.html",
-      button7: "https://ardatrkmnoglu.com/apps/wordgame.html",
-      button8: "https://ardatrkmnoglu.com/apps/weather.html",
-    };
-
-    Object.keys(buttons).forEach(id => {
-      const btn = document.getElementById(id);
-      if (btn) {
-        btn.addEventListener("click", () => {
-          window.location.href = buttons[id];
-        });
-      }
-    });
-
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-    document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
-  </script>
+  <script src="site.js"></script>
 </body>
 
 </html>

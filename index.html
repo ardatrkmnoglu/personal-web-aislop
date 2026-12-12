@@ -5,200 +5,375 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Arda Türkmenoğlu — Computer Science & Engineering student at Istanbul Technical University. Portfolio and personal website.">
-  <meta property="og:title" content="Arda Türkmenoğlu — Portfolio">
+    content="Arda Türkmenoğlu — computer engineering student at Istanbul Technical University, working close to the hardware: kernels, flight displays, graphics drivers.">
+  <meta property="og:title" content="Arda Türkmenoğlu">
   <meta property="og:description"
-    content="CS Student at Istanbul Technical University. Developer, engineer, and lifelong learner.">
+    content="Computer engineering at ITU. Kernels in x86 assembly, flight displays in C, graphics drivers that aren't allowed to crash.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ardatrkmnoglu.com">
-  <title>Arda Türkmenoğlu — Portfolio</title>
+  <meta name="theme-color" content="#ffd60a">
+  <title>Arda Türkmenoğlu</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&family=STIX+Two+Text:ital,wght@0,400..700;1,400..700&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function (d) {
+      d.classList.add("js");
+      var m = null;
+      try { m = localStorage.getItem("mode"); } catch (e) {}
+      d.dataset.mode = m || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    })(document.documentElement);
+  </script>
 </head>
 
-<body>
-  <nav class="navbar">
-    <ul>
-      <li>
-        <p><img class="logo" src="images/logo2tr.png" alt="Logo"></p>
-      </li>
-      <li><a href="index.html" class="active">Homepage</a></li>
-      <li><a href="funfacts.html">About</a></li>
-      <li><a href="https://ardatrkmnoglu.com/cv/resume.html">Resume</a></li>
-      <li><a href="apps.html">Applications</a></li>
-    </ul>
-  </nav>
+<body data-theme="sun">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <div class="main-container">
-    <section class="intro fade-in" id="intro">
+  <header class="bar">
+    <a class="mark" href="index.html" aria-label="Arda Türkmenoğlu, home">
+      <svg viewBox="0 0 160 440" aria-hidden="true">
+        <line x1="62" y1="22" x2="140" y2="108" />
+        <line x1="18" y1="220" x2="140" y2="220" />
+        <line x1="62" y1="418" x2="140" y2="332" />
+      </svg>
+      <span>Arda Türkmenoğlu</span>
+    </a>
+    <p class="where mono" aria-hidden="true"><span>Hello</span></p>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Index</a>
+      <a href="apps.html">Work</a>
+      <a href="funfacts.html">About</a>
+      <a href="#resume">Résumé</a>
+    </nav>
+    <button class="mode" type="button" aria-pressed="false" aria-label="Dark mode">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" /><path d="M10 2a8 8 0 0 1 0 16z" /></svg>
+      <span class="mono">Dark</span>
+    </button>
+  </header>
 
-      <h1>Hello, I'm <span class="accent-text">Arda Türkmenoğlu</span></h1>
-      <p class="subtitle">Computer Science & Engineering · Istanbul Technical University · 🇹🇷</p>
-      <p class="subtitle">This is the AI-slopped version of <a href="https://ardatrkmnoglu.com">my original website</a>.
-        Visit the original one for a more authentic experience.</p>
+  <main id="main">
+
+    <!-- 00 · Hero ------------------------------------------------------- -->
+    <section class="scene hero wrap" data-theme="sun" data-label="Hello">
+      <svg class="rays" viewBox="-100 -100 200 200" aria-hidden="true">
+        <circle r="17" />
+        <g stroke-width="6.5">
+          <line pathLength="1" style="--k:0" x1="0" y1="-30" x2="0" y2="-94" />
+          <line pathLength="1" style="--k:1" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(20)" />
+          <line pathLength="1" style="--k:2" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(40)" />
+          <line pathLength="1" style="--k:3" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(60)" />
+          <line pathLength="1" style="--k:4" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(80)" />
+          <line pathLength="1" style="--k:5" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(100)" />
+          <line pathLength="1" style="--k:6" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(120)" />
+          <line pathLength="1" style="--k:7" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(140)" />
+          <line pathLength="1" style="--k:8" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(160)" />
+          <line pathLength="1" style="--k:9" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(180)" />
+          <line pathLength="1" style="--k:10" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(200)" />
+          <line pathLength="1" style="--k:11" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(220)" />
+          <line pathLength="1" style="--k:12" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(240)" />
+          <line pathLength="1" style="--k:13" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(260)" />
+          <line pathLength="1" style="--k:14" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(280)" />
+          <line pathLength="1" style="--k:15" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(300)" />
+          <line pathLength="1" style="--k:16" x1="0" y1="-30" x2="0" y2="-94" transform="rotate(320)" />
+          <line pathLength="1" style="--k:17" x1="0" y1="-30" x2="0" y2="-70" transform="rotate(340)" />
+        </g>
+      </svg>
+
+      <div class="hero__top">
+        <span class="mono">Istanbul — 41.10° N, 29.02° E</span>
+      </div>
+
+      <div>
+        <h1 class="hero__name">
+          <span class="line"><span>Arda</span></span>
+          <span class="line"><span>Türkmenoğlu</span></span>
+        </h1>
+
+        <div class="hero__foot">
+          <p class="hero__lede">I study computer engineering at Istanbul Technical University and like to work
+            close to the hardware: a kernel in x86 assembly, flight instruments in C, graphics drivers that
+            aren't allowed to crash.</p>
+          <dl class="facts mono">
+            <div><dt>Now</dt><dd>Computer Engineering, ITU</dd></div>
+            <div><dt>Lately</dt><dd>Middleware intern, HAVELSAN</dd></div>
+            <div><dt>From</dt><dd>Kayseri, Türkiye</dd></div>
+          </dl>
+          <a class="cue mono" href="#short" aria-label="Scroll to content"><i></i>Scroll</a>
+        </div>
+      </div>
     </section>
 
-    <section class="about-section fade-in" id="about">
-      <div class="glass-card">
-        <div class="section-title">
-          <span class="icon">👤</span>
-          <h2>About Me</h2>
+    <!-- 01 · In short --------------------------------------------------- -->
+    <section class="scene block wrap" id="short" data-theme="tomato" data-label="01 — In short">
+      <header class="shead rv">
+        <span class="mono">01</span>
+        <h2>In short</h2>
+        <span class="mono">Kayseri → Istanbul</span>
+      </header>
+
+      <p class="statement fill">Born in Kayseri in 2004. In 2023 I placed among the top 1,000 in Türkiye's
+        university entrance exam and chose computer engineering at ITU. Most of what I build lives close to the
+        metal: <em>bootloaders, flight displays, drivers that aren't allowed to crash.</em></p>
+
+      <div class="research">
+        <div class="research__lead rv">
+          <span class="mono">Research interests</span>
+          <p>Dependable &amp; <span class="nowrap">fault-tolerant</span> computing</p>
         </div>
-        <div class="about-content">
-          <img class="about-photo" src="images/arda.jpeg" onmouseover="this.src='images/IMG_2612.JPG'"
-            onmouseout="this.src='images/arda.jpeg'" alt="Arda Türkmenoğlu">
-          <div class="about-text">
-            <p>
-              I was born in 2004 in Kayseri, Türkiye. I have achieved country-wide degrees in both
-              high school and university exams. I was one of the first 1000 students in the 2023
-              University Entrance Exam in Türkiye.
-            </p>
-            <p>
-              Today, I'm studying Computer Engineering at Istanbul Technical University.
-              My interest fields are Autonomous Transportation Systems, Microprocessor Systems,
-              and Semiconductors.
-            </p>
+        <div class="research__row">
+          <span class="mono research__tag rv">Applied to</span>
+          <ol class="interests">
+            <li class="rv" style="--d:0"><span class="mono">01</span><b>Machine learning hardware</b></li>
+            <li class="rv" style="--d:1"><span class="mono">02</span><b>Autonomous transportation systems</b></li>
+            <li class="rv" style="--d:2"><span class="mono">03</span><b>Medical image analysis</b></li>
+          </ol>
+        </div>
+        <div class="research__row">
+          <span class="mono research__tag rv">As well as</span>
+          <ol class="interests">
+            <li class="rv" style="--d:0"><span class="mono">04</span><b>Microprocessor systems</b></li>
+            <li class="rv" style="--d:1"><span class="mono">05</span><b>Semiconductors</b></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 · Selected work ---------------------------------------------- -->
+    <section class="scene block wrap" id="work" data-theme="lilac" data-label="02 — Selected work">
+      <header class="shead rv">
+        <span class="mono">02</span>
+        <h2>Selected work</h2>
+        <span class="mono">From github.com/ardatrkmnoglu</span>
+      </header>
+
+      <ol class="index">
+        <li class="rv">
+          <a class="row" href="apps.html#lvgl-pfd">
+            <span class="mono">01</span>
+            <span class="row__name">lvgl-pfd</span>
+            <span class="row__what">A Boeing-style primary flight display, drawn from primitives with LVGL.</span>
+            <span class="row__tag mono">C · LVGL</span>
+            <span class="row__go" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="apps.html#opengl-collab-tests">
+            <span class="mono">02</span>
+            <span class="row__name">opengl-collab-tests</span>
+            <span class="row__what">Robustness tests for OpenGL SC 2.0 drivers, every case in its own process.</span>
+            <span class="row__tag mono">C · POSIX</span>
+            <span class="row__go" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="apps.html#phone-passkeys">
+            <span class="mono">03</span>
+            <span class="row__name">phone-passkeys</span>
+            <span class="row__what">Phone passkeys for Firefox on Linux, with a sandboxed Rust helper.</span>
+            <span class="row__tag mono">Rust · WebAuthn</span>
+            <span class="row__go" aria-hidden="true">→</span>
+          </a>
+        </li>
+        <li class="rv">
+          <a class="row" href="apps.html#ardonium-os">
+            <span class="mono">04</span>
+            <span class="row__name">ardonium/OS</span>
+            <span class="row__what">A kernel and bootloader in x86 assembly, written from zero.</span>
+            <span class="row__tag mono">Assembly</span>
+            <span class="row__go" aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ol>
+
+      <div class="after rv">
+        <a class="link-big" href="apps.html">Everything else, plus the early minigames</a>
+        <span class="mono">More on the work page →</span>
+      </div>
+    </section>
+
+    <!-- 03 · Toolbox ---------------------------------------------------- -->
+    <section class="scene block" id="toolbox" data-theme="mint" data-label="03 — Toolbox">
+      <div class="strip" aria-hidden="true">
+        <div class="strip__track">
+          <span>C</span><span>C++</span><span>x86 Assembly</span><span>Verilog</span><span>Rust</span><span>OpenGL</span><span>LVGL</span><span>POSIX</span><span>Python</span><span>Swift</span><span>SDL2</span><span>Xlib</span><span>C</span><span>C++</span><span>x86 Assembly</span><span>Verilog</span><span>Rust</span><span>OpenGL</span>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <header class="shead rv">
+          <span class="mono">03</span>
+          <h2>Toolbox &amp; languages</h2>
+          <span class="mono">What I reach for</span>
+        </header>
+
+        <div class="toolbox">
+          <div class="rv">
+            <h3 class="mono">Technical</h3>
+            <dl class="kit">
+              <div><dt class="mono">Low-level</dt><dd><span>C</span><span>C++</span><span>x86 Assembly</span><span>Verilog</span></dd></div>
+              <div><dt class="mono">OS &amp; concurrency</dt><dd><span>POSIX</span><span>Multithreading</span><span>Process isolation</span></dd></div>
+              <div><dt class="mono">Graphics &amp; UI</dt><dd><span>OpenGL / SC 2.0</span><span>GLSL</span><span>LVGL</span><span>SDL2</span><span>X11 / Xlib</span></dd></div>
+              <div><dt class="mono">High-level &amp; web</dt><dd><span>Python</span><span>Swift / SwiftUI</span><span>HTML</span><span>CSS</span><span>JavaScript</span></dd></div>
+              <div><dt class="mono">Everyday tools</dt><dd><span>Git</span><span>Bash / Zsh</span><span>Make</span></dd></div>
+            </dl>
+          </div>
+
+          <div class="rv" style="--d:1">
+            <h3 class="mono">Spoken</h3>
+            <ul class="tongues">
+              <li>
+                <div class="tongues__head"><b>Türkçe</b><span class="mono">Native</span></div>
+                <div class="cefr"><i class="on" style="--n:0"></i><i class="on" style="--n:1"></i><i class="on" style="--n:2"></i><i class="on" style="--n:3"></i><i class="on" style="--n:4"></i><i class="on" style="--n:5"></i></div>
+              </li>
+              <li>
+                <div class="tongues__head"><b>English</b><span class="mono">C1</span></div>
+                <div class="cefr"><i class="on" style="--n:0"></i><i class="on" style="--n:1"></i><i class="on" style="--n:2"></i><i class="on" style="--n:3"></i><i class="on" style="--n:4"></i><i></i></div>
+              </li>
+              <li>
+                <div class="tongues__head"><b>Italiano</b><span class="mono">A2</span></div>
+                <div class="cefr"><i class="on" style="--n:0"></i><i class="on" style="--n:1"></i><i></i><i></i><i></i><i></i></div>
+              </li>
+              <li>
+                <div class="tongues__head"><b>Deutsch</b><span class="mono">A1</span></div>
+                <div class="cefr"><i class="on" style="--n:0"></i><i></i><i></i><i></i><i></i><i></i></div>
+              </li>
+            </ul>
+            <div class="cefr-legend mono" aria-hidden="true"><span>A1</span><span>A2</span><span>B1</span><span>B2</span><span>C1</span><span>C2</span></div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="skills-section fade-in" id="skills">
-      <div class="glass-card">
-        <div class="section-title">
-          <span class="icon">⚡</span>
-          <h2>Tech Stack</h2>
+    <!-- 04 · Résumé (no colour on purpose) -------------------------------- -->
+    <section class="scene block wrap resume" id="resume" data-theme="paper" data-label="04 — Résumé">
+      <header class="shead rv">
+        <span class="mono">04</span>
+        <h2>Résumé</h2>
+        <span class="mono">Last updated Nov 2026</span>
+      </header>
+
+      <div class="cv-top rv">
+        <div>
+          <h3>A. Arda Türkmenoğlu</h3>
+          <p>Systems and software engineer in training, focused on low-level programming, embedded systems and
+            digital design. My research interests are dependable and fault-tolerant computing, with applications in
+            machine learning hardware, autonomous transportation systems and medical image analysis, as well as
+            microprocessor systems and semiconductors.</p>
         </div>
-        <div class="skills-grid">
-          <span class="skill-pill">C</span>
-          <span class="skill-pill">C++</span>
-          <span class="skill-pill">x86 Assembly</span>
-          <span class="skill-pill">Verilog</span>
-          <span class="skill-pill">Swift</span>
-          <span class="skill-pill">Java</span>
-          <span class="skill-pill">HTML</span>
-          <span class="skill-pill">CSS</span>
-          <span class="skill-pill">JavaScript</span>
+        <a class="btn" href="https://ardatrkmnoglu.com/cv/resume.html">Printable CV ↗</a>
+      </div>
+
+      <div class="cv-part rv">
+        <h4>Experience</h4>
+        <div class="cv-item">
+          <header>
+            <h5>HAVELSAN</h5>
+            <span class="when">July – August 2026</span>
+          </header>
+          <p class="role">Middleware Software Engineering Intern</p>
+          <ul>
+            <li><b>Embedded GUI architecture.</b> Built a zero-widget primary flight display on LVGL, bypassing
+              stock widgets for direct draw calls, custom 2D rotation and clipping masks, so flight telemetry
+              renders with no widget overhead.</li>
+            <li><b>Safety-critical graphics verification.</b> Wrote a robustness test framework for OpenGL SC 2.0
+              drivers that checks deterministic error handling against driver faults, memory limits and
+              sentinel values.</li>
+            <li><b>Fault containment.</b> Isolated every test with POSIX process management
+              (<code>fork</code>, <code>waitpid</code>), so fatal driver crashes such as <code>SIGSEGV</code> or
+              <code>SIGABRT</code> are recorded instead of halting the suite.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-part rv">
+        <h4>Education</h4>
+        <div>
+          <div class="cv-item">
+            <header><h5>Istanbul Technical University</h5><span class="when">Oct 2023 – Jun 2028 (expected)</span></header>
+            <p class="role">B.Sc. Computer Engineering — CGPA 3.30 / 4</p>
+          </div>
+          <div class="cv-item">
+            <header><h5>Kayseri Tekden Science High School</h5><span class="when">2018 – 2022</span></header>
+          </div>
+          <div class="cv-item">
+            <header><h5>Primary &amp; secondary school, Develi, Kayseri</h5><span class="when">2010 – 2018</span></header>
+          </div>
+        </div>
+      </div>
+
+      <div class="cv-part rv">
+        <h4>Voluntary work</h4>
+        <div class="cv-inline">
+          <p><b>ITU Artificial Intelligence Club</b> — active member, involved in decision-making; organised
+            registration, the foyer and speaker reception at events.</p>
+          <p><b>ITU Turkic World Studies Club</b> — organisations, events and meetings.</p>
+          <p><b>ITU ACM Student Chapter</b> — behind-the-scenes roles across several events.</p>
+          <p>Volunteered on advanced logic design and hardware implementations under Asst. Prof. Dr. Yavuz
+            Köroğlu.</p>
+        </div>
+      </div>
+
+      <div class="cv-part rv">
+        <h4>Open source</h4>
+        <div class="cv-inline">
+          <p><a href="https://github.com/ardatrkmnoglu/lvgl-pfd">lvgl-pfd</a>,
+            <a href="https://github.com/ardatrkmnoglu/opengl-collab-tests">opengl-collab-tests</a>,
+            <a href="https://github.com/ardatrkmnoglu/phone-passkeys">phone-passkeys</a>,
+            <a href="https://github.com/ardatrkmnoglu/ardonium-os">ardonium-os</a>,
+            <a href="https://github.com/ardatrkmnoglu/acme-digisim-gui">acme-digisim-gui</a>,
+            <a href="https://ardatrkmnoglu.github.io/lawyer-finder/">lawyer-finder</a>.
+            Details on the <a href="apps.html">work page</a>.</p>
         </div>
       </div>
     </section>
 
-    <section class="timeline-section fade-in" id="education">
-      <div class="glass-card">
-        <div class="section-title">
-          <span class="icon">🎓</span>
-          <h2>Education</h2>
+    <!-- 05 · Quote ------------------------------------------------------ -->
+    <section class="scene block wrap" id="quote" data-theme="red" data-label="05 — Atatürk">
+      <figure class="quote">
+        <div class="quote__frame rv">
+          <img class="quote__img" src="images/Ataturk.jpg" width="840" height="430"
+            alt="Portrait of Mustafa Kemal Atatürk" loading="lazy">
         </div>
-        <div class="timeline">
-          <div class="timeline-item">
-            <div class="timeline-date">2010 – 2018</div>
-            <div class="timeline-title">Primary & Secondary Education</div>
-            <div class="timeline-desc">Develi, Kayseri</div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-date">2018 – 2022</div>
-            <div class="timeline-title">Kayseri Tekden Science High School</div>
-            <div class="timeline-desc">Kayseri</div>
-          </div>
-          <div class="timeline-item current">
-            <div class="timeline-date">2023 – Present</div>
-            <div class="timeline-title">Istanbul Technical University</div>
-            <div class="timeline-desc">Computer Engineering · 3rd Year</div>
-          </div>
+        <div>
+          <blockquote class="fill">“Societies that want to live comfortably without working, getting tired and
+            producing are doomed to lose first their dignity, then their freedom, and then their independence and
+            future.”</blockquote>
+          <figcaption class="mono rv">Mustafa Kemal Atatürk</figcaption>
         </div>
+      </figure>
+    </section>
+
+  </main>
+
+  <!-- Footer -------------------------------------------------------------- -->
+  <footer class="scene foot wrap" data-theme="ink" data-label="Say hello">
+    <p class="foot__hello split">Say <span class="hl">merhaba.</span></p>
+    <div class="foot__grid">
+      <nav class="foot__links" aria-label="Elsewhere">
+        <a href="https://github.com/ardatrkmnoglu">GitHub</a>
+        <a href="https://linkedin.com/in/ardatrkmnoglu">LinkedIn</a>
+        <a href="https://x.com/ArdaTrkmnoglu">X / Twitter</a>
+        <a href="https://instagram.com/ardatrkmnoglu">Instagram</a>
+      </nav>
+      <div>
+        <p class="mono" style="opacity:.6">Email</p>
+        <button class="mail" type="button">Show address</button>
+        <p class="foot__note" style="margin-top:1.5rem">ITU Ayazağa Campus, Maslak, Istanbul.</p>
       </div>
-    </section>
-
-    <section class="languages-section fade-in" id="languages">
-      <div class="glass-card">
-        <div class="section-title">
-          <span class="icon">🌍</span>
-          <h2>Languages</h2>
-        </div>
-        <div class="languages-grid">
-          <div class="lang-card">
-            <span class="flag">🇹🇷</span>
-            <div class="lang-info">
-              <span class="lang-name">Turkish</span>
-              <span class="lang-level">Native</span>
-            </div>
-          </div>
-          <div class="lang-card">
-            <span class="flag">🇺🇸</span>
-            <div class="lang-info">
-              <span class="lang-name">English</span>
-              <span class="lang-level">Upper-Intermediate</span>
-            </div>
-          </div>
-          <div class="lang-card">
-            <span class="flag">🇮🇹</span>
-            <div class="lang-info">
-              <span class="lang-name">Italian</span>
-              <span class="lang-level">Elementary</span>
-            </div>
-          </div>
-          <div class="lang-card">
-            <span class="flag">🇩🇪</span>
-            <div class="lang-info">
-              <span class="lang-name">German</span>
-              <span class="lang-level">Elementary</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="quick-links fade-in" id="quick-links">
-      <a href="funfacts.html" class="glass-card quick-link-card">
-        <span class="link-icon">✦</span>
-        <span class="link-title">More Facts About Me</span>
-        <span class="link-desc">Fun facts, hobbies & interests</span>
-      </a>
-      <a href="apps.html" class="glass-card quick-link-card">
-        <span class="link-icon">⚙</span>
-        <span class="link-title">Applications</span>
-        <span class="link-desc">Mini-apps & games I've built</span>
-      </a>
-    </section>
-
-    <section class="quote-section fade-in" id="quote">
-      <div class="glass-card quote-card">
-        <img class="quote-image" src="images/Ataturk.jpeg" alt="Mustafa Kemal Atatürk">
-        <blockquote>
-          Societies that want to live comfortably without working, getting tired and producing
-          are doomed to lose first their dignity, then their freedom, and then their independence and future.
-        </blockquote>
-        <p class="quote-author">Mustafa Kemal Atatürk</p>
-      </div>
-    </section>
-  </div>
-
-  <footer>
-    <img src="images/logotrn2.png" alt="Team Sunlight Logo">
-    <p>© 2026 Arda Türkmenoğlu</p>
-    <p class="footer-links">
-      <a href="https://github.com/ardatrkmnoglu">GitHub</a>
-      <a href="https://x.com/ArdaTrkmnoglu">Twitter</a>
-      <a href="https://instagram.com/ardatrkmnoglu">Instagram</a>
-      <a href="https://linkedin.com/in/ardatrkmnoglu">LinkedIn</a>
-    </p>
+      <p class="foot__note">This is an alternate edition of my site. The original, hand-written one is still up
+        at <a href="https://ardatrkmnoglu.com">ardatrkmnoglu.com</a>.</p>
+    </div>
+    <div class="foot__base mono">
+      <img src="images/logotrn2.png" alt="Team Sunlight" width="795" height="596" loading="lazy">
+      <span>© 2026 Arda Türkmenoğlu</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
 
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -40px 0px'
-    });
-
-    document.querySelectorAll('.fade-in').forEach((el) => {
-      observer.observe(el);
-    });
-  </script>
+  <script src="site.js"></script>
 </body>
 
 </html>

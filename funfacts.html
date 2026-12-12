@@ -4,144 +4,231 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Fun facts about Arda Türkmenoğlu — hobbies, interests, and more.">
+  <meta name="description" content="About Arda Türkmenoğlu: Kayseri, Fenerbahçe, Euroleague nights, the gym, and the songs on repeat.">
+  <meta name="theme-color" content="#f6e8cf">
   <title>About — Arda Türkmenoğlu</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
+  <script>
+    (function (d) {
+      d.classList.add("js");
+      var m = null;
+      try { m = localStorage.getItem("mode"); } catch (e) {}
+      d.dataset.mode = m || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    })(document.documentElement);
+  </script>
 </head>
 
-<body>
-  <nav class="navbar">
-    <ul>
-      <li>
-        <p><img class="logo" src="images/logo2tr.png" alt="Logo"></p>
-      </li>
-      <li><a href="index.html">Homepage</a></li>
-      <li><a href="funfacts.html" class="active">About</a></li>
-      <li><a href="https://ardatrkmnoglu.com/cv/resume.html">Resume</a></li>
-      <li><a href="apps.html">Applications</a></li>
-    </ul>
-  </nav>
+<body class="page-about" data-theme="cream">
+  <a class="skip" href="#main">Skip to content</a>
 
-  <div class="main-container">
-    <div class="page-header fade-in">
-      <h1>Fun Facts About Me</h1>
-    </div>
+  <header class="bar">
+    <a class="mark" href="index.html" aria-label="Arda Türkmenoğlu, home">
+      <svg viewBox="0 0 160 440" aria-hidden="true">
+        <line x1="62" y1="22" x2="140" y2="108" />
+        <line x1="18" y1="220" x2="140" y2="220" />
+        <line x1="62" y1="418" x2="140" y2="332" />
+      </svg>
+      <span>Arda Türkmenoğlu</span>
+    </a>
+    <p class="where mono" aria-hidden="true"><span>About</span></p>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Index</a>
+      <a href="apps.html">Work</a>
+      <a href="funfacts.html" aria-current="page">About</a>
+      <a href="index.html#resume">Résumé</a>
+    </nav>
+    <button class="mode" type="button" aria-pressed="false" aria-label="Dark mode">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8" /><path d="M10 2a8 8 0 0 1 0 16z" /></svg>
+      <span class="mono">Dark</span>
+    </button>
+  </header>
 
-    <section class="fade-in">
-      <div class="glass-card facts-card">
-        <p>Here are some facts you may want to know about me:</p>
-        <br>
-        <p>
-          I am<br>
-          ・20 years old,<br>
-          ・Virgo,<br>
-          ・Fenerbahçe fan,<br>
-          and have a very cute and loving girlfriend,
-          <a class="ayda-link"
-            href="https://itu-itis.github.io/introduction-to-information-systems-2024-itu-itis24-aytimur23/TermProject/index.html">Ayda</a>.
-        </p>
-        <br>
-        <p>I love watching basketball (especially Euroleague), training in gym, and listening to music.</p>
-        <br>
-        <p>Here are my recent favourites that I am listening to:</p>
-        <br>
-        <div class="music-grid">
-          <div class="glass-card music">
-            <p>・Modern Talking - Atlantis Is Calling (S.O.S. for Love)</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/53PlbcGzLTx65vjaS6tG0N?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Tarkan - Vay Anam Vay</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/3fjYuKRu0Wtyh2bnfSRaxk?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・manifest &amp; Ajda Pekkan - Hileli</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/4eBE6hpwm7aJxIY4iwgwU8?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Tame Impala - The Moment</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/1UYj8qTWjneZJDVjUMwMub?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Kanye West - Through The Wire</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/5awFsxOECAVPdOUMIjepQ3?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Ajda Pekkan - Arada Sırada (Dance Remix)</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/5N6TbAsR8nGrfzBj8lLd3m?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Sagopa Kajmer - Söylenecek Çok Şey Var</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/1kk9Y7DIQBuHymFgdSRckG?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Sagopa Kajmer - Yaptığın Hatalar Kadar Büyük Olmadın</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/5CijwnR4NrDjYRza8SoO7H?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Tame Impala - One More Hour</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/0mO6oS60RST2sWmN2FKknP?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
-          <div class="glass-card music">
-            <p>・Tame Impala - Love/Paranoia</p>
-            <iframe data-testid="embed-iframe" style="border-radius:12px"
-              src="https://open.spotify.com/embed/track/5h9hkYIBWTZYFRmF6Iz1gt?utm_source=generator&theme=0" height="152"
-              frameBorder="0" allowfullscreen="" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-              loading="lazy"></iframe>
-          </div>
+  <main id="main">
+
+    <!-- Hero ------------------------------------------------------------ -->
+    <section class="scene about-hero wrap" data-theme="cream" data-label="About">
+      <div class="about-hero__text">
+        <h1 class="split">Merhaba<span class="hl">.</span></h1>
+        <p class="gloss mono rv">Turkish for hello</p>
+        <div class="rv" style="--d:1">
+          <p>I'm Arda: computer engineering at ITU, born in Kayseri in 2004. The other pages are about registers
+            and drivers. This one is about the rest: the team, the music, the people.</p>
         </div>
-    </section>
-  </div>
+      </div>
 
-  <footer>
-    <img src="images/logotrn2.png" alt="Team Sunlight Logo">
-    <p>© 2026 Arda Türkmenoğlu</p>
-    <p class="footer-links">
-      <a href="https://github.com/ardatrkmnoglu">GitHub</a>
-      <a href="https://x.com/ArdaTrkmnoglu">Twitter</a>
-      <a href="https://instagram.com/ardatrkmnoglu">Instagram</a>
-      <a href="https://linkedin.com/in/ardatrkmnoglu">LinkedIn</a>
-    </p>
+      <button class="photo rv" type="button" aria-pressed="false" style="--d:2"
+        aria-label="Photo of Arda. Press to switch between now and 2007.">
+        <span class="photo__frame">
+          <img class="now" src="images/arda-now.jpg" width="960" height="1280" alt="Arda today, against an old stone wall">
+          <img class="then" src="images/arda-2007.jpg" width="960" height="1280" alt="Arda as a toddler at a computer keyboard, 2007" loading="lazy">
+        </span>
+        <span class="photo__cap mono">
+          <span class="now-l">Now</span><span class="then-l">March 2007 · first keyboard</span>
+          <span>Hover or tap ⇄</span>
+        </span>
+      </button>
+    </section>
+
+    <!-- 01 · Facts ------------------------------------------------------ -->
+    <section class="scene block wrap" data-theme="saffron" data-label="01 — A few facts">
+      <header class="shead rv">
+        <span class="mono">01</span>
+        <h2>A few facts</h2>
+        <span class="mono">In no particular order</span>
+      </header>
+      <dl class="facts-list">
+        <div class="rv"><dt class="mono">Age</dt><dd><span data-age="2004-09-20">22</span><small>Born in Kayseri, 2004.</small></dd></div>
+        <div class="rv" style="--d:1"><dt class="mono">Sign</dt><dd>Virgo<small>Yes, it shows in the CSS.</small></dd></div>
+        <div class="rv"><dt class="mono">Team</dt><dd>Fenerbahçe<span class="fb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><small>Sarı-lacivert, win or lose.</small></dd></div>
+        <div class="rv" style="--d:1"><dt class="mono">Courtside</dt><dd>Euroleague<small>Basketball, ideally on a Thursday night.</small></dd></div>
+        <div class="rv"><dt class="mono">After class</dt><dd>The gym<small>And music, constantly. See below.</small></dd></div>
+        <div class="rv heart" style="--d:1"><dt class="mono">Heart</dt><dd><a href="https://itu-itis.github.io/introduction-to-information-systems-2024-itu-itis24-aytimur23/TermProject/index.html">Ayda</a><small>My very cute and loving girlfriend.</small></dd></div>
+      </dl>
+    </section>
+
+    <!-- 02 · Route ------------------------------------------------------ -->
+    <section class="scene route wrap" data-theme="pomegranate" data-label="02 — The route">
+      <header class="shead rv">
+        <span class="mono">02</span>
+        <h2>The route so far</h2>
+        <span class="mono">Central Anatolia → the Bosphorus</span>
+      </header>
+      <p class="route__title split">From Develi to the Bosphorus.</p>
+      <ol class="stops">
+        <li class="rv"><span class="mono">2010 – 2018</span><b>Develi</b><span>Primary and secondary school, in the foothills of Erciyes.</span></li>
+        <li class="rv" style="--d:1"><span class="mono">2018 – 2022</span><b>Kayseri</b><span>Tekden Science High School.</span></li>
+        <li class="rv" style="--d:2"><span class="mono">2023 – now</span><b>Istanbul</b><span>Computer engineering at ITU, Ayazağa campus.</span></li>
+      </ol>
+    </section>
+
+    <!-- 03 · Music ------------------------------------------------------ -->
+    <section class="scene block wrap" data-theme="cream" data-label="03 — On repeat">
+      <header class="shead rv">
+        <span class="mono">03</span>
+        <h2>On repeat</h2>
+        <span class="mono">16 tracks</span>
+      </header>
+      <div class="tracks-head">
+        <h2 class="split">Kulağımda.</h2>
+        <p class="rv">“In my ears.” The songs I keep coming back to lately: Turkish pop and rap, a lot of Tame
+          Impala, and some Kanye.</p>
+      </div>
+      <ol class="tracks">
+        <li class="track rv" style="--d:0">
+          <p class="track__t"><span><b>Atlantis Is Calling (S.O.S. for Love)</b><span>Modern Talking</span></span></p>
+          <iframe title="Modern Talking — Atlantis Is Calling (S.O.S. for Love) on Spotify" src="https://open.spotify.com/embed/track/53PlbcGzLTx65vjaS6tG0N?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:1">
+          <p class="track__t"><span><b>Vay Anam Vay</b><span>Tarkan</span></span></p>
+          <iframe title="Tarkan — Vay Anam Vay on Spotify" src="https://open.spotify.com/embed/track/3fjYuKRu0Wtyh2bnfSRaxk?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:2">
+          <p class="track__t"><span><b>Hileli</b><span>manifest &amp; Ajda Pekkan</span></span></p>
+          <iframe title="manifest &amp; Ajda Pekkan — Hileli on Spotify" src="https://open.spotify.com/embed/track/4eBE6hpwm7aJxIY4iwgwU8?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:0">
+          <p class="track__t"><span><b>The Moment</b><span>Tame Impala</span></span></p>
+          <iframe title="Tame Impala — The Moment on Spotify" src="https://open.spotify.com/embed/track/1UYj8qTWjneZJDVjUMwMub?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:1">
+          <p class="track__t"><span><b>Through The Wire</b><span>Kanye West</span></span></p>
+          <iframe title="Kanye West — Through The Wire on Spotify" src="https://open.spotify.com/embed/track/5awFsxOECAVPdOUMIjepQ3?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:2">
+          <p class="track__t"><span><b>Moser</b><span>Stavroz</span></span></p>
+          <iframe title="Stavroz — Moser on Spotify" src="https://open.spotify.com/embed/track/4yQuv8hvkx9GUvumdzNVj1?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:0">
+          <p class="track__t"><span><b>Söylenecek Çok Şey Var</b><span>Sagopa Kajmer</span></span></p>
+          <iframe title="Sagopa Kajmer — Söylenecek Çok Şey Var on Spotify" src="https://open.spotify.com/embed/track/1kk9Y7DIQBuHymFgdSRckG?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:1">
+          <p class="track__t"><span><b>İster İstemez</b><span>Sagopa Kajmer</span></span></p>
+          <iframe title="Sagopa Kajmer — İster İstemez on Spotify" src="https://open.spotify.com/embed/track/1JoA4XoDPDvmAYPq5zxXz4?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:2">
+          <p class="track__t"><span><b>Daha İyi</b><span>manifest</span></span></p>
+          <iframe title="manifest — Daha İyi on Spotify" src="https://open.spotify.com/embed/track/2AhfH5OG1o12XEqGZUgEPT?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:0">
+          <p class="track__t"><span><b>Toz Pembe</b><span>manifest</span></span></p>
+          <iframe title="manifest — Toz Pembe on Spotify" src="https://open.spotify.com/embed/track/24CSPGkF9QB1zW07dgtZhr?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:1">
+          <p class="track__t"><span><b>One More Hour</b><span>Tame Impala</span></span></p>
+          <iframe title="Tame Impala — One More Hour on Spotify" src="https://open.spotify.com/embed/track/0mO6oS60RST2sWmN2FKknP?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:2">
+          <p class="track__t"><span><b>Love/Paranoia</b><span>Tame Impala</span></span></p>
+          <iframe title="Tame Impala — Love/Paranoia on Spotify" src="https://open.spotify.com/embed/track/5h9hkYIBWTZYFRmF6Iz1gt?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:0">
+          <p class="track__t"><span><b>Raindrops</b><span>Metro Boomin &amp; Travis Scott</span></span></p>
+          <iframe title="Metro Boomin &amp; Travis Scott — Raindrops on Spotify" src="https://open.spotify.com/embed/track/1pacwLXyRO47ka0v6LTIiY?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:1">
+          <p class="track__t"><span><b>ZEZE (feat. Travis Scott &amp; Offset)</b><span>Kodak Black</span></span></p>
+          <iframe title="Kodak Black — ZEZE (feat. Travis Scott &amp; Offset) on Spotify" src="https://open.spotify.com/embed/track/0FZ4Dmg8jJJAPJnvBIzD9z?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:2">
+          <p class="track__t"><span><b>Runaway</b><span>Kanye West</span></span></p>
+          <iframe title="Kanye West — Runaway on Spotify" src="https://open.spotify.com/embed/track/3DK6m7It6Pw857FcQftMds?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+        <li class="track rv" style="--d:0">
+          <p class="track__t"><span><b>Muamma</b><span>Sagopa Kajmer</span></span></p>
+          <iframe title="Sagopa Kajmer — Muamma on Spotify" src="https://open.spotify.com/embed/track/1yaJL4f2OTNWXpJvvif5pV?utm_source=generator"
+            allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer class="scene foot wrap" data-theme="ink" data-label="Say hello">
+    <p class="foot__hello split">Say <span class="hl">merhaba.</span></p>
+    <div class="foot__grid">
+      <nav class="foot__links" aria-label="Elsewhere">
+        <a href="https://github.com/ardatrkmnoglu">GitHub</a>
+        <a href="https://linkedin.com/in/ardatrkmnoglu">LinkedIn</a>
+        <a href="https://x.com/ArdaTrkmnoglu">X / Twitter</a>
+        <a href="https://instagram.com/ardatrkmnoglu">Instagram</a>
+      </nav>
+      <div>
+        <p class="mono" style="opacity:.6">Email</p>
+        <button class="mail" type="button">Show address</button>
+        <p class="foot__note" style="margin-top:1.5rem">ITU Ayazağa Campus, Maslak, Istanbul.</p>
+      </div>
+      <p class="foot__note">This is an alternate edition of my site. The original, hand-written one is still up
+        at <a href="https://ardatrkmnoglu.com">ardatrkmnoglu.com</a>.</p>
+    </div>
+    <div class="foot__base mono">
+      <img src="images/logotrn2.png" alt="Team Sunlight" width="795" height="596" loading="lazy">
+      <span>© 2026 Arda Türkmenoğlu</span>
+      <a href="#main">Back to top ↑</a>
+    </div>
   </footer>
 
-  <script>
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-        }
-      });
-    }, {threshold: 0.1, rootMargin: '0px 0px -40px 0px'});
-
-    document.querySelectorAll('.fade-in').forEach((el) => observer.observe(el));
-  </script>
+  <script src="site.js"></script>
 </body>
 
 </html>
